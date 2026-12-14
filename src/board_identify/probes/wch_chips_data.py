@@ -1,7 +1,7 @@
 """CH32 names generated from ch32-device-data (MIT).
 
 Source: https://github.com/ch32-riscv-ug/ch32-device-data
-Source revision: c6fe4962f59421ba83e3566e774c1fae39b05724
+Source revision: e55b00054617ff5dbc54627a111e66fbf8256138
 Inputs: index/device_ids.csv and index/parts.csv.
 Regenerate with scripts/generate_wch_chips.py; do not edit by hand.
 Copyright (c) 2026 CH32 RISC-V User Group.
@@ -27,7 +27,7 @@ CHIP_NAMES: dict[int, str] = {
     0x00530600: "CH32V005D6U6",
     0x00600600: "CH32V006",
     0x00610600: "CH32V006",
-    0x00620600: "CH32V006F8U7",
+    0x00620600: "CH32V006",
     0x00630600: "CH32V006F8P7",
     0x00640600: "CH32V006F4U6",
     0x00670600: "CH32V006D8U7",
